@@ -1,0 +1,293 @@
+/* ============================================
+   Jisung Jung - Personal Homepage
+   Design based on plsullivan.web.unc.edu
+   ============================================ */
+
+/* Reset & Base */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #444;
+    background-color: #5e5e5e;
+}
+
+a {
+    color: #21759b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Site Container - white box centered on gray bg */
+.site-container {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 40px;
+    background-color: #fff;
+}
+
+/* Header */
+.site-header {
+    padding: 24px 0;
+}
+
+.site-title {
+    font-family: 'Open Sans', Helvetica, Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #444;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.site-title a {
+    color: #444;
+    text-decoration: none;
+}
+
+.site-title a:hover {
+    text-decoration: none;
+}
+
+.site-description {
+    font-size: 13px;
+    color: #757575;
+    margin-top: 4px;
+}
+
+/* Navigation — exact match to reference */
+.site-nav {
+    margin: 24px 0 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: block;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid #ededed;
+    border-bottom: 1px solid #ededed;
+}
+
+.nav-menu li {
+    display: inline-block;
+    margin: 0 40px 0 0;
+    position: relative;
+}
+
+.nav-menu li:last-child {
+    margin-right: 0;
+}
+
+.nav-menu a {
+    display: inline-block;
+    padding: 0;
+    line-height: 44px;
+    font-size: 12px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #6a6a6a;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: #21759b;
+    text-decoration: none;
+}
+
+.current-menu-item a {
+    font-weight: 700;
+    color: #636363;
+}
+
+/* Main Content */
+.site-content {
+    padding: 0;
+    margin: 24px 0 0;
+}
+
+article {
+    padding: 0 0 24px;
+}
+
+.entry-content {
+    padding: 0;
+    overflow: hidden; /* clearfix for floated profile photo */
+}
+
+/* Headings */
+.entry-content h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #757575;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.entry-content h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #444;
+    margin-bottom: 4px;
+}
+
+.entry-content p {
+    font-size: 14px;
+    line-height: 24px;
+    margin-bottom: 24px;
+    color: #444;
+}
+
+.meta {
+    font-size: 13px;
+    color: #757575;
+    margin-bottom: 8px !important;
+    font-style: italic;
+}
+
+/* Profile Photo - floated right like reference */
+.profile-photo {
+    float: right;
+    width: 220px;
+    height: auto;
+    margin: 12px 0 12px 24px;
+    border: 1px solid #ddd;
+}
+
+/* Lists */
+.cert-list {
+    list-style: none;
+    padding: 0;
+}
+
+.cert-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.cert-list li:last-child {
+    border-bottom: none;
+}
+
+.cert-list strong {
+    color: #444;
+}
+
+.detail {
+    font-size: 13px;
+    color: #757575;
+    display: block;
+    margin-top: 4px;
+}
+
+/* Bullet lists (CV-style) */
+.bullet-list {
+    list-style: disc;
+    padding-left: 24px;
+    margin-bottom: 24px;
+}
+
+.bullet-list li {
+    font-size: 14px;
+    line-height: 22px;
+    padding: 4px 0;
+    color: #444;
+}
+
+/* Skill list */
+.skill-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.skill-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    line-height: 22px;
+}
+
+.skill-list li:last-child {
+    border-bottom: none;
+}
+
+/* Experience / Education items */
+.experience-item,
+.education-item {
+    margin-bottom: 24px;
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid #ddd;
+    padding: 16px 0;
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+    .site-container {
+        margin: 0;
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    .site-header {
+        padding: 20px 0;
+    }
+
+    .nav-menu li {
+        display: block;
+        margin: 0;
+    }
+
+    .nav-menu a {
+        display: block;
+        line-height: 40px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .profile-photo {
+        float: none;
+        display: block;
+        width: 180px;
+        margin: 12px auto 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-title {
+        font-size: 22px;
+    }
+
+    .entry-content h2 {
+        font-size: 18px;
+    }
+
+    .profile-photo {
+        width: 150px;
+    }
+}
