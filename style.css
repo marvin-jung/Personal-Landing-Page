@@ -35,7 +35,7 @@ img {
 /* Site Container - white box centered on gray bg */
 .site-container {
     max-width: 1040px;
-    margin: 0 auto;
+    margin: 32px auto 0;
     padding: 0 40px;
     background-color: #fff;
 }
